@@ -1,0 +1,18 @@
+mkdir puff-lab
+cd puff-lab
+
+type nul > index.html
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Puff Lab</title>
+</head>
+<body>
+
+  <h1>Puff Lab</h1>
+  <p>Bem-vindo à Puff Lab</p>
+
+</body>
+</html>
